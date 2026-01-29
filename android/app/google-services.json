@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "128849629979",
+    "project_id": "mulitmodel-f3816",
+    "storage_bucket": "mulitmodel-f3816.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128849629979:android:70a7e6b0e5e1700b89b9be",
+        "android_client_info": {
+          "package_name": "com.example.tinyapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "128849629979-09t504mfvdf0dd1ltam5glu6tv8i2jad.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tinyapp",
+            "certificate_hash": "7eaa46f0c3e9d467ff79aa2db69cfb925bc10d3d"
+          }
+        },
+        {
+          "client_id": "128849629979-4abv2ohg6066hiscvom7qqopbmu0opds.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-khK2QQH-gBZFF6d8bfrEVuVMhiPgsq0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "128849629979-4abv2ohg6066hiscvom7qqopbmu0opds.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "128849629979-u2uvn9d02e090u93m4a8f39k9j6svbhq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tinyapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
